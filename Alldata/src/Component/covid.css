@@ -1,0 +1,48 @@
+/* Container layout */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 40px;
+  background-color: #f8f9fa; /* Light background for the page */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Individual Card Styling */
+.feature-card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 16px; /* Smooth rounded corners */
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px); /* Lift effect on hover */
+}
+
+/* Typography */
+.feature-card h3 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: #4a4a4a;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  flex-grow: 1; /* Pushes the arrow to the bottom */
+  margin-bottom: 30px;
+}
+
+/* The Arrow */
+.arrow {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1a1a1a;
+}
